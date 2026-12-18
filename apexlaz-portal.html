@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project ApexLaz // Forensic Compliance Portal</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+  :root { --bg:#14110F; --card:#1D1815; --hover:#251F1B; --bdr:#332A24; --goldbdr:#6E472B; --cop:#B56935; --coph:#C8773F; --gold:#E5A96D; --embg:#082E24; --embdr:#135E49; --emdot:#10B981; --txt:#F5F2EB; --mut:#A69D95; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--txt); font-family:'IBM Plex Sans',sans-serif; line-height:1.5; padding:28px 36px 32px; }
+  .container { max-width:1360px; margin:0 auto; min-height:calc(100vh - 60px); display:flex; flex-direction:column; }
+  .hero-header { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; padding-bottom:24px; border-bottom:1px solid var(--bdr); }
+  .hero-right { display:flex; flex-direction:column; align-items:flex-end; gap:12px; flex-shrink:0; }
+  .eyebrow { font-size:11px; font-weight:700; letter-spacing:0.12em; color:var(--gold); text-transform:uppercase; margin-bottom:6px; }
+  .hero-title { font-size:26px; font-weight:800; color:#FFF; margin-bottom:6px; }
+  .hero-sub { font-size:13.5px; color:var(--mut); }
+  .status-pill { display:inline-flex; align-items:center; gap:8px; background:var(--embg); border:1px solid var(--embdr); color:#6EE7B7; font-size:12px; font-weight:600; padding:6px 14px; border-radius:999px; }
+  .status-dot { width:8px; height:8px; background:var(--emdot); border-radius:50%; box-shadow:0 0 8px var(--emdot); }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:9px 15px; border-radius:8px; font-size:12.5px; font-weight:600; cursor:pointer; border:1px solid var(--bdr); background:var(--card); color:var(--txt); text-decoration:none; }
+  .btn:hover { background:var(--hover); border-color:var(--goldbdr); }
+  .btn-copper { background:var(--cop); border-color:#D2854E; color:#FFF; }
+  .btn-copper:hover { background:var(--coph); }
+  .primary-bar { display:flex; justify-content:space-between; align-items:center; padding:28px 0 32px; border-bottom:1px solid var(--bdr); gap:16px; flex-wrap:wrap; }
+  .p-tab { padding:11px 20px; border-radius:10px; font-size:13.5px; font-weight:600; cursor:pointer; background:var(--card); border:1px solid var(--bdr); color:var(--mut); }
+  .p-tab.active { background:var(--cop); border-color:#D98A54; color:#FFF; }
+  .s-pill { padding:9px 18px; border-radius:999px; font-size:12.5px; font-weight:600; cursor:pointer; background:var(--card); border:1px solid var(--bdr); color:var(--mut); }
+  .s-pill.active { background:var(--cop); border-color:#D98A54; color:#FFF; }
+  .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-bottom:28px; }
+  .kpi-card, .panel-box { background:var(--card); border:1px solid var(--bdr); border-radius:12px; padding:18px 20px; }
+  .mono { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--gold); }
+  .search-input { background:var(--card); border:1px solid var(--bdr); border-radius:8px; padding:9px 14px; color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:12px; }
+  .table-wrap { background:var(--card); border:1px solid var(--bdr); border-radius:12px; overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th { text-align:left; padding:13px 16px; background:#181411; color:var(--gold); font-size:11px; text-transform:uppercase; border-bottom:1px solid var(--bdr); }
+  td { padding:14px 16px; border-bottom:1px solid #26201C; }
+  .badge-pass { display:inline-block; padding:3px 9px; border-radius:6px; background:var(--embg); border:1px solid var(--embdr); color:#6EE7B7; font-size:11px; font-weight:700; }
+  .hidden { display:none !important; }
+  .modal-backdrop { position:fixed; inset:0; background:rgba(0,0,0,0.8); display:flex; align-items:center; justify-content:center; z-index:999; padding:20px; }
+  .modal-card { background:var(--card); border:1px solid var(--goldbdr); border-radius:14px; max-width:520px; width:100%; padding:24px; }
+</style>
+</head>
+<body>
+<div id="appRoot" class="container"></div>
+<script src="app-data.js"></script>
+<script src="app-ui.js"></script>
+</body>
+</html>
